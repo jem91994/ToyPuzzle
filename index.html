@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rubik's Cube</title>
+<meta name="description" content="Scramble a 3D Rubik's Cube and race the clock to solve it.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><div><a id="home" href="/" hidden>← BoredSquad</a><h1>Rubik's Cube</h1></div><div class="clock"><b id="time">0:00.00</b><span id="stats">0 turns</span></div></header>
+  <div id="view"></div>
+  <p id="status" role="status">Press Scramble to start. Until then, drag to look around.</p>
+</main>
+<aside>
+  <div>
+    <button class="go" id="scramble">Scramble</button>
+    <div class="row"><button id="undo">Undo</button><button id="redo">Redo</button><button id="reset">Reset</button></div>
+  </div>
+  <div><h2>Turn a face (' means counterclockwise)</h2><div id="keys"></div></div>
+  <div><label for="speed">Turn speed</label><input type="range" id="speed" min="1" max="10" value="6"></div>
+  <p>Drag a sticker to turn a layer. Drag the background to look around.</p>
+  <p>Keyboard: <kbd>U D L R F B</kbd> turn faces, <kbd>M E S</kbd> turn middle slices, <kbd>X Y Z</kbd> rotate the whole cube. Hold <kbd>Shift</kbd> to reverse. Arrow keys look around, <kbd>Ctrl Z</kbd> undoes. Letters always match the side facing you.</p>
+  <p id="account" hidden><span id="who"></span><a id="login" hidden>Log in to save your best time</a> <a id="board">See the leaderboard</a></p>
+</aside>
+<script src="vendor/three.min.js"></script>
+<script src="site.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
